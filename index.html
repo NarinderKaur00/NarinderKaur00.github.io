@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narinder Kaur - Portfolio</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <p>Narinder Kaur</p>
+
+        <div style="display: flex;">
+            <ul>
+                <li><a id="home-anchor" href="#">Home</a></li>
+                <li><a id="exp-anchor" href="#experience">Experience</a></li>
+                <!-- TEMPORARILY HIDDEN: remove style="display: none;" below to show the Projects nav link again -->
+                <li style="display: none;"><a id="proj-anchor" href="#projects">Projects</a></li>
+                <li><a id="stack-anchor" href="#tech-stack">Tech Stack</a></li>
+                <li><a id="edu-anchor" href="#education">Education</a></li>
+            </ul>
+            <button class="mode theme-toggle-btn" onClick="toggleTheme()">
+                <i id="icon" class="fa-solid fa-sun" aria-hidden="true"></i>
+            </button>
+
+            <button class="burger" id="burger">
+                &#9776
+            </button>
+        </div>
+
+    </nav>
+
+    <div class="profile">
+        <div class="photo-frame">
+            <svg class="ring-text" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                <defs>
+                    <path id="ring-text-path"
+                          d="M 100,100 m -93.5,0 a 93.5,93.5 0 1,1 187,0 a 93.5,93.5 0 1,1 -187,0"/>
+                </defs>
+                <!-- One word centred on each of the ring's 8 colour segments -->
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="36.7">SOFTWARE</textPath>
+                </text>
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="110.2">DEVELOPER</textPath>
+                </text>
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="183.6">SOFTWARE</textPath>
+                </text>
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="257.0">DEVELOPER</textPath>
+                </text>
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="330.5">SOFTWARE</textPath>
+                </text>
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="403.9">DEVELOPER</textPath>
+                </text>
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="477.3">SOFTWARE</textPath>
+                </text>
+                <text dominant-baseline="middle" text-anchor="middle">
+                    <textPath href="#ring-text-path" startOffset="550.8">DEVELOPER</textPath>
+                </text>
+            </svg>
+            <div class="profile-photo">
+                <img src="assets/img/my-photo.jpeg" alt="Profile photo">
+            </div>
+        </div>
+        <div class="bio-text">
+            <h2>About Me</h2><span></span>
+            <p>Software Engineer | MERN Stack Developer | Software Testing Engineer | Lifelong Learner</p>
+            <p>Software Engineer with experience in Full-Stack Development and Software Testing. Skilled in JavaScript,
+                React.js, Node.js, Express.js, MongoDB, SQL, Git, and modern web technologies. Experienced in developing
+                web applications, designing REST APIs, troubleshooting issues, and validating software quality through
+                testing. Passionate about creating scalable applications, learning emerging technologies, and
+                contributing to collaborative engineering teams.</p>
+
+            <div class="social-media">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"><a href="https://www.linkedin.com/in/narinder-kaur-b353192a8/"
+                    target="_blank" rel="noopener">LinkedIn</a></i>
+                <i class="fa-brands fa-github" aria-hidden="true"><a href="https://github.com/NarinderKaur00" target="_blank"
+                        rel="noopener">GitHub</a></i>
+                <i class="fa-solid fa-download" aria-hidden="true"><a
+                        href="assets/resume/NarinderKaur_TIET2026.pdf" target="_blank"
+                        rel="noopener">Résumé</a></i>
+                <i class="fa-solid fa-envelope" aria-hidden="true"><a
+                        href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mansimanoor96@gmail.com"
+                        target="_blank" rel="noopener">Email Me</a></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="experience" id="experience">
+        <h2>Experience</h2><span></span>
+
+        <div class="experience-container">
+            <div class="exp">
+                <span class="role"><i class="fa-solid fa-laptop" aria-hidden="true"></i>
+                    Software Engineer</span>
+                    <span class="company"><i class="fa-solid fa-building" aria-hidden="true"></i>
+                    SmartStatz Solutions LLP (Remote)</span>
+                    <span class="date"><i class="fa-solid fa-clock" aria-hidden="true"></i>
+                    April 2025 – Dec 2025</span>
+                    <span class="date">
+                    <i class="fa-brands fa-stack-overflow" aria-hidden="true"></i>
+                    JavaScript, Microsoft Dynamics 365 CRM, Power Apps, Power Automate, Manual Testing, UAT
+                </span>
+                    <p class="description">Developed and customized Microsoft Dynamics 365 CRM and Power Apps
+                        solutions using JavaScript and Power Automate to meet business requirements, designed and
+                        executed 500+ manual test cases and User Acceptance Testing to validate application
+                        functionality, and identified, documented, and resolved 700+ software defects to ensure
+                        software quality and successful releases.
+                    </p><br>
+            </div>
+
+            <div class="exp">
+                <span class="role"><i class="fa-solid fa-laptop" aria-hidden="true"></i>
+                    Research Intern</span>
+                <span class="company"><i class="fa-solid fa-building" aria-hidden="true"></i>
+                    IoT Security Lab, Thapar Institute of Engineering and Technology</span>
+                <span class="date"><i class="fa-solid fa-clock" aria-hidden="true"></i>
+                    July 2024 – Dec 2024</span>
+                <span class="date">
+                    <i class="fa-brands fa-stack-overflow" aria-hidden="true"></i>
+                    React.js, Virtualization, Network Simulation, Cybersecurity Testing
+                </span>
+                <p class="description">Developed a web-based network simulator using React.js and
+                    virtualization to model complex virtual network environments for cybersecurity research,
+                    and integrated automated virtual machines with simulated attacks, including Brute Force
+                    and Man-in-the-Middle (MITM), to support security testing, vulnerability analysis, and
+                    system validation.
+                </p><br>
+            </div>
+
+            <div class="exp">
+                <span class="role"><i class="fa-solid fa-laptop" aria-hidden="true"></i>
+                    Software Developer Intern</span>
+                <span class="company"><i class="fa-solid fa-building" aria-hidden="true"></i>
+                    Xebia IT Architects</span>
+                <span class="date"><i class="fa-solid fa-clock" aria-hidden="true"></i>
+                    June 2023 – July 2023</span>
+                <span class="date">
+                    <i class="fa-brands fa-stack-overflow" aria-hidden="true"></i>
+                    HTML, CSS, JavaScript, React.js, SQL
+                </span>
+                <p class="description">Developed a banking website and improved its overall efficiency by
+                    20% through performance optimisation and a cleaner front-end implementation, and designed
+                    and built the interactive dashboards the platform required, presenting key banking data in
+                    a clear, accessible layout that streamlined day-to-day operations for its users.
+                </p><br>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TEMPORARILY HIDDEN: remove style="display: none;" below to show the Notable Projects section again -->
+    <div class="projects" id="projects" style="display: none;">
+        <h2>Notable Projects</h2><span></span>
+        <div class="project-section">
+
+            <div class="content">
+                <div class="shop-drop background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Shop n' Drop Store</h3>
+                    <p>Shop n' Drop is a modern, high-performance e-commerce application built with Angular. It allows
+                        customers to browse a product catalog, manage their shopping cart, and proceed through a
+                        streamlined, simulated checkout process.
+                    </p>
+                    <a href="https://shop-drop-store.web.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="ng-kenya background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>NG Kenya</h3>
+                    <p>NG Kenya is an annual conference organized by Angular Kenya,
+                        dedicated to fostering growth and expertise within the Angular community.
+                        Over the years, NG Kenya has offered a robust learning experience for all
+                        levels of Angular expertise. </p>
+                    <a href="https://ng-kenya.com/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="nova-reel background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Nova Reel</h3>
+                    <p>Nova Reel is a modern, AI-powered Angular application that revolutionizes
+                        how you discover movies and TV shows. Built with Google's Genkit AI framework,
+                        it provides intelligent, personalized recommendations that understand your preferences
+                        and help you find your next favorite watch.</p>
+                    <a href="https://nova-reels.web.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="nano-studio background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Nano Studio</h3>
+                    <p>Nano Studio is s an AI-powered Angular application, using Google's Gemini 3 Pro
+                        "Nano Banana Pro" to transform simple smartphone product photos into studio-quality,
+                        culturally rich marketing assets — instantly. 📸✨</p>
+                    <a href="https://nano-studios.web.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="wander-genie background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Wander Genie</h3>
+                    <p>Wander Genie is a web application that generates personalized travel itineraries using AI.
+                        Users can log in, define their travel preferences (destination, duration, budget, interests),
+                        and receive a structured day-by-day plan generated by Gemini AI.</p>
+                    <a href="https://wandersgenie.web.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="bytewise background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Bytewise</h3>
+                    <p>Bytewise is an AI-powered e-commerce app that allows customers to interact with an AI
+                        agent to query the shop's inventory, and perform user actions such as add to cart.</p>
+                    <a href="https://bytewise-shop.web.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="sky-garden background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Sky.Garden</h3>
+                    <p>SkyGarden is an e-commerce platform built for African businesses. Business
+                        owners who want to use the platform download the Sky.Garden Merchant App
+                        either from Google Play or the App Store and set up an account.</p>
+                    <a href="https://sky.garden/home" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="sky-tickets background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Sky Tickets</h3>
+                    <p>SkyTickets is a ticketing platform built for event organizers.
+                        Organizers who want to use the platform can create an account, upload events,
+                        manage and sell tickets directly to customers through the website.</p>
+                    <a href="https://skytickets.ke/tickets" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="enone-loan-app background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Loan Management System</h3>
+                    <p>A loan management system meant to streamline the loan application
+                        process for 1500 small businesses and individuals in Kenya. The goal is to empower
+                        customers to apply for loans directly, regardless of location, removing the traditional
+                        reliance on SMEs and SACCOs as intermediaries.</p>
+                    <a href="https://enonecustomer.netlify.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="edvntrs-info background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Edventures Official Website</h3>
+                    <p>A one-stop comprehensive platform where aspiring and current
+                        entrepreneurs can explore and engage with Edventures' offerings.
+                        Learn about Edventures' mission, discover the range of services provided,
+                        and sign up for personalized entrepreneurship coaching.</p>
+                    <a href="https://edventures-web.netlify.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="edvntrs-anna background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Edventures - Entrepreneurship with Anna</h3>
+                    <p>This site provides an in-depth look at the comprehensive
+                        entrepreneurship coaching program.  Learn how the domain-specific
+                        virtual assistant, Anna, empowers entrepreneurs and organizations with personalized support,
+                        expert guidance, data-driven insights, and strategic guidance to fuel business growth.</p>
+                    <a href="https://edventures.netlify.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="resume-bldr background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Online Resume Builder</h3>
+                    <p>This project focused on developing a user-friendly resume builder application.
+                        The goal was to create a tool that simplifies the resume creation process,
+                        allowing users to easily input their information and generate
+                        professional-looking resumes.</p>
+                    <a href="https://resumebuild.netlify.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="devfest-app background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>GDG DevFest Kenya 2020</h3>
+                    <p>Official GDG DevFest Kenya site used to provide important information on the
+                        previously held DevFest 2020: schedule, speakers, registration links, recorded sessions & live
+                        chat.</p>
+                    <a href="https://devfestkenya.netlify.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="gcsp-app background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>GCSP Website</h3>
+                    <p>GCSP is an education technology company providing technological tools
+                        to connect learners and tutors on demand. The flagship product,
+                        the GCSP app, connects global learners to professional tutors who can
+                        help the learners learn anything on-demand, anywhere, anytime. </p>
+                    <a href="https://gcspapp.netlify.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="virt-retreat background bg-image">
+                </div>
+                <div class="footer">
+                    <h3>Virtual Retreat</h3>
+                    <p>A website providing user registration and authorized access to expert videos
+                        and content for a virtual retreat focused on achieving abundance in wealth and
+                        wellbeing.</p>
+                    <a href="https://virtualretreat.netlify.app/" target="_blank" rel="noopener">Check it out</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tech-stack" id="tech-stack">
+        <h2>Tech Stack</h2><span></span>
+
+        <div class="stack-imgs">
+            <img src="assets/img/stack/cplusplus-logo.svg" alt="C++">
+            <img src="assets/img/stack/javascript.svg" alt="JavaScript">
+            <img src="assets/img/stack/html5.svg" alt="HTML5">
+            <img src="assets/img/stack/css.svg" alt="CSS3">
+            <img src="assets/img/stack/react-logo.svg" alt="React.js">
+            <img src="assets/img/stack/nodejs-logo.svg" alt="Node.js">
+            <img src="assets/img/stack/express-logo.svg" alt="Express.js">
+            <img src="assets/img/stack/mongodb-logo.svg" alt="MongoDB">
+            <img src="assets/img/stack/mysql.svg" alt="MySQL">
+            <img src="assets/img/stack/git-logo.svg" alt="Git">
+        </div>
+    </div>
+
+    <div class="education" id="education">
+        <h2>Education</h2><span></span>
+        <div class="edu">
+            <span class="course"><i class="fa-solid fa-book" aria-hidden="true"></i>
+                B.Tech. Computer Engineering</span>
+            <span class="school"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                Thapar Institute of Engineering and Technology, Patiala, Punjab</span>
+            <span class="date"><i class="fa-solid fa-clock" aria-hidden="true"></i>
+                2021 - 2025</span>
+            <p class="description">Graduated with a CGPA of 7.31/10, building a strong foundation in software
+                engineering, data structures, databases, and the full software development lifecycle. Completed
+                certifications in web development and data analytics &amp; visualization, reached the finals of
+                the BlackRock Hackathon among the top 10 teams, and was an active member of various
+                problem-solving communities throughout my time on campus.</p>
+        </div>
+
+        <div class="edu">
+            <span class="course"><i class="fa-solid fa-book" aria-hidden="true"></i>
+                Senior Secondary (Class XII)</span>
+            <span class="school"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                Gobindgarh Public School, Mandi Gobindgarh, Punjab</span>
+            <span class="date"><i class="fa-solid fa-clock" aria-hidden="true"></i>
+                2021</span>
+            <p class="description">Completed Senior Secondary education with 89%, finishing among the top 5% of
+                students, and served as Head Girl of the school. Stayed actively involved in extracurricular
+                activities throughout, and represented my district, Fatehgarh Sahib, twice at state-level
+                badminton competitions.</p>
+        </div>
+    </div>
+
+    <footer>
+        <span class="footer_desc">Done with &#10084; by <a class="git_link" href="https://github.com/NarinderKaur00"
+                target="_blank" rel="noopener">Narinder Kaur</a></span>
+    </footer>
+</body>
+<script src="js/index.js"></script>
+
+</html>
